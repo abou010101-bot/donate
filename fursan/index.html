@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>جاري التحويل...</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<noscript><meta http-equiv="refresh" content="0; url=https://linktr.ee/forsan.qyam"></noscript>
+<script>
+(function () {
+  var fallback = "https://linktr.ee/forsan.qyam";
+  function go(u) { location.replace(u); }
+  fetch("target.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { return r.json(); })
+    .then(function (d) { go(d && /^https:\/\//.test(d.url) ? d.url : fallback); })
+    .catch(function () { go(fallback); });
+})();
+</script>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:40px">
+<p>جاري التحويل...</p>
+</body>
+</html>
